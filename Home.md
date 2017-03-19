@@ -1,0 +1,7 @@
+# Welcome to the RPCAutomation wiki!#
+
+Hi, This project is about generating automatic C code for RPC from XML file.
+
+Time Line : 
+* 20 March - Begin, 
+* 20 March - python script to generate C header files from XML modelling is complete
