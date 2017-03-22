@@ -6,3 +6,4 @@ Time Line :
 * 20 March - Begin, 
 * 20 March - python script to generate C header files from XML modelling is complete
 * 22 March - python script to generate Serialize functions for C objects is complete
+* 22 March - python script to generate DeSerialize functions for C objects is complete
