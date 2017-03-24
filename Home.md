@@ -8,3 +8,4 @@ Time Line : 2017
 * 22 March - python script to generate Serialize functions for C objects is complete
 * 22 March - python script to generate DeSerialize functions for C objects is complete
 * 23 March - Basic RPC infra is ready and tested. However, code auto generation is not done yet. 
+* 24 March - Added example to demonstrate the RPC infra working. Next, to Automate the RPC server stubs and client stubs using scipt
